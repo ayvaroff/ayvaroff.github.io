@@ -42,8 +42,8 @@ export default {
         - Migrated CI/CD pipelines between Jenkins and GitLab CI, making deployments smoother.
         - Managed and extended Storybook with custom addons that teams use as tools in their daily work.
         - Improved compliance and core game components, always focusing on code quality.
-        - Helped design and roll out a system for iOS bundle deployment and delivery.
-        - Participated in technical interviews and mentored junior developers in the Evolution TypeScript Bootcamp.
+        - Co-designed and launched a robust system for iOS bundle deployment and delivery, supporting faster and safer releases.
+        - Actively contributed to team growth by conducting technical interviews and mentoring junior developers in the Evolution TypeScript Bootcamp.
       `,
       stack: ["TypeScript", "React", "Node.js", "PostgreSQL", "Python", "Docker", "GitLab CI", "AWS S3", "Jenkins", "Storybook"],
     },
