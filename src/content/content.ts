@@ -143,7 +143,7 @@ export default {
           title: "Software | Game Developer",
           dates: "Nov 2015 - Mar 2017",
           description: dedent`
-            - Built internal tools and admin panels for game event and player data management using C#/.NET, PHP, and JavaScript.
+            - Built internal tools and admin panels for game event and player save data management using C#/.NET, PHP, and JavaScript.
             - Developed game features for “Midnight Castle” using Lua.
           `,
         },
@@ -195,14 +195,19 @@ export default {
     },
     {
       name: "Freelance web and mobile apps (2015 - 2021)",
-      stack: ["TypeScript", "React", "Next.js", "Node.js", "Cordova", "Ionic Framework", "Angular", "Swift"],
+      stack: ["TypeScript", "React", "Redux", "Next.js", "Node.js", "D3.js", "Jest", "Storybook", "Architectural Design", "Cordova", "Ionic Framework", "Angular", "Swift"],
       source_code_link: null,
       link: null,
       description: dedent`
         Part-time contract work alongside full-time roles.
         - Delivered web products end-to-end with Next.js and Node.js, from UI implementation to REST APIs, authentication flows, and database operations.
         - Built SaaS-style admin functionality and server-side data handling.
-        - Developed and published cross-platform mobile apps with Cordova and Ionic to the App Store and Google Play, and shipped iOS prototypes in Swift to validate product ideas quickly.
+        - Developed and published cross-platform mobile apps with Cordova and Ionic (Angular) to the App Store and Google Play, and shipped iOS prototypes in Swift to validate product ideas quickly.
+        - Designed and implemented features for a custom interactive video constructor using TypeScript, React, and D3.js.
+        - Made architectural changes that helped the app scale and made it easier to maintain.
+        - Refactored the Redux store to improve state management and speed up adding new features.
+        - Set up TypeScript, linting, and Jest unit tests to keep the codebase clean and reliable.
+        - Introduced Storybook to make component development and testing smoother for the team.
       `
     },
   ],
